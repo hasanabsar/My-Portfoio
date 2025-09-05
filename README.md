@@ -1,2 +1,2 @@
-# My-Portfoio
-Using: Html, Css, Js
+# My-Portfolio
+Portfolio Using: HTML, CSS, JS
